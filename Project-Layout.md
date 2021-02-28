@@ -1,7 +1,5 @@
 # CollabHERative
 
-## My Profile
-
 # Dashboard
 
 (post timeline)
