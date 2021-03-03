@@ -32,7 +32,7 @@ only signed in users can view site for safety reasons, splash page will provide 
 ### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
     * While on any page of the site:
-        * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+        * I can log out of my account and be redirected to a page displaying recent showcase.
             * So that I can easily log out to keep my information secure.
 
 # Showcases
@@ -56,7 +56,7 @@ only signed in users can view site for safety reasons, splash page will provide 
             * So that I can read and interact with the showcase via comments and likes
 
 ### Updating showcases
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to edit my showcase by clicking an Edit button associated with the showcase anywhere that showcase appears.
     * When I'm on the `/dashboard/showcases`, `/showcases/:id`, or `/users/:id/showcases` pages:
         * I can click "Edit" to make permanent changes to showcases I have posted.
             * So that I can fix any errors I make in my showcases.
