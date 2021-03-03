@@ -70,10 +70,60 @@ only signed in users can view site for safety reasons, splash page will provide 
 
 ### when logged in
 
-*I can view all candidates and their profile details, resume, showcase, connect (send message) I can view candidate showcases and profiles, and message, create opportunities and view all opportunities but I cannot create a showcase. 
+* I can view all candidates and their profile details, resume, showcase, connect (send message) 
+* I can view candidate showcases and profiles, and message, create opportunities and view all opportunities  
+* I cannot create a showcase. 
 
 # allies 
 
 ### when logged in
 
-*I can view candidate showcases and profiles, and message, create opportunities but I cannot view all opportunities available or create a showcase. 
+* I can view candidate showcases and profiles, and message, create opportunities but 
+* I cannot view all opportunities available 
+* I cannot create a showcase. 
+
+# Opportunities 
+
+### Create Opportunity
+
+* I as a signed in user can create an opportunity that specifies a company, role description, requirements and how to apply. 
+* I can attach an image
+* I can use keywords from skills list of (languages/creative tools)
+* I can attach a specified relative tech field category i.e.: UX/UI, Full stack, machine learning. 
+
+### Update an Opportunity
+
+* I can change the specified data fields entered when I created the opportunity
+* I can change the relative skills
+* I can change the img uploaded
+* I can change the specified relative tech field category 
+
+### Delete an Opportunity
+
+* I can delete an opportunity and remove it from viewable categories from other users. 
+
+#Skills
+
+### User Profile
+
+* I can list relative skills to me on on my profile under the "skills" section.
+* when I create a showcase I can list the skills I used in creating example project
+* skills can be languages, frameworks, creative tools, professional skills etc 
+
+### Search
+
+* I can search for opportunities by these same skill keywords. 
+* I can search for showcases based on these same skill keywords
+* I can search for other users based on these same skill keywords
+
+# Companies 
+
+### opportunities
+
+* I can search for opportunities based on company 
+
+### Users
+
+* I can search for users based on the company listed as their employer 
+
+
