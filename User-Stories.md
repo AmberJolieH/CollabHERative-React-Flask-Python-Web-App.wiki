@@ -99,7 +99,7 @@ only signed in users can view site for safety reasons, splash page will provide 
 ### Delete an Opportunity
 * I can delete an opportunity and remove it from viewable categories from other users. 
 
-#Skills
+# Skills
 
 ### User Profile
 * I can list relative skills to me on on my profile under the "skills" section.
