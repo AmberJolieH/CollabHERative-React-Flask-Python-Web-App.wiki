@@ -1,5 +1,5 @@
 # MVP List
-CollabHERative is a web app for women in tech to network with one another as well as theor allies and recruitors.
+CollabHERative is a web app for women in tech to network with one another as well as their allies and recruitors.
 
 ### . New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
