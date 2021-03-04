@@ -15,6 +15,8 @@ Welcome to the CollabHERative-React-Flask-Python-Web-App wiki!
 * create a showcase
 * create a opportunity
 * connect
+  * inbox of messages 
+
 
 ## dashboard
 
