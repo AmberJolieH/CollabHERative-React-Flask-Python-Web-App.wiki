@@ -6,19 +6,19 @@ Welcome to the CollabHERative-React-Flask-Python-Web-App wiki!
 
 ## Splash page
 
-*about
-*login
-*signup
+* about
+* login
+* signup
 
 ## user profile 
 
-*create a showcase
-*create a opportunity
-*connect
+* create a showcase
+* create a opportunity
+* connect
 
 ## dashboard
 
-*all showcases
-*all opportunities 
+* all showcases
+* all opportunities 
 
 ## about
